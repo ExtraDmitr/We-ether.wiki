@@ -1,6 +1,6 @@
-Welcome to the We-ether wiki!
+Welcome to the team We-ether wiki!
 
-## We-ether project - decentralized marine weather-collection system
+## "We-ether station" project - decentralized marine weather-collection system
 
 ### Description
 The project is aimed to facilitate a
