@@ -4,11 +4,11 @@ Welcome to the team We-ether wiki!
 
 ### Description
 The project is aimed to facilitate a
-decentralized collection of the  weather data in marine environment. The main
-difference with established projects - focus on sea going ships and weather collection in the sea.
+decentralized collection of the  weather data in the marine context. The main
+difference with established projects - the focus on seafaring ships and weather data collection in the sea context.
 Blockchain technology is used to validate and reward the act of data collection.
 
-Ocean-going vessels equipped with a weather station
+Ocean-going vessels equipped with such weather station 
 will highly contribute with hard-to-access meteorological data.
 
 ### Required sensors
