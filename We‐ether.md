@@ -31,9 +31,9 @@ The project may be expanded with the following parts:
 
 
 ### Members of the group:
-1) Anandeswari G
-2) Mehmet K
-3) Dmitrii A
+> 1) Anandeswari G
+> 2) Mehmet K
+> 3) Dmitrii A
 
 
 
