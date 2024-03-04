@@ -5,4 +5,5 @@ a) sensor check, b) data collection, c) acquisition of timestamp, d) data upload
 
 Along with development of the project and introduction with new parts, flowchart will be updated.
 
-![SEAS - Frame 1](https://github.com/ExtraDmitr/We-ether/assets/160846943/51500712-3e27-48a0-b1af-f0dd69ba9e71)
+
+![SEAS - Frame 2](https://github.com/ExtraDmitr/We-ether/assets/160846943/8c7437d0-0c4a-4d28-ab1a-00506d532064)
