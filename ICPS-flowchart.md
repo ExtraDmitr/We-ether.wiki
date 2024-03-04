@@ -8,4 +8,4 @@ Some blocks are painted in grey - they will be elaborated later.
 Along with development of the project and introduction with new parts, flowchart will be updated.
 
 
-![SEAS - Frame 2](https://github.com/ExtraDmitr/We-ether/assets/160846943/8c7437d0-0c4a-4d28-ab1a-00506d532064)
+![SEAS - Frame 2 (1)](https://github.com/ExtraDmitr/We-ether/assets/160846943/2e58c28d-a9e1-489d-a604-4c56caea4539)
