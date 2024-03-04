@@ -20,13 +20,14 @@ Currently on the prototype phase the solution is being tested with following def
 4) Real-time clock
 
 The project may be expanded with the following parts:
-a) Wi-Fi module
-b) SD card slot
-c) PM sensor
-d) gas sensors (CO2, NOx..)
-e) accumulator/battery pack & solar panel
-f) GPS module
-g) Wind-sensor 
+
+* a) Wi-Fi module
+* b) SD card slot``
+* c) PM sensor
+* d) gas sensors (CO2, NOx..)
+* e) accumulator/battery pack & solar panel
+* f) GPS module
+* g) Wind-sensor 
 
 
 ### Members of the group:
