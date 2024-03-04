@@ -9,3 +9,4 @@ Along with development of the project and introduction with new parts, flowchart
 
 
 ![SEAS - Frame 2 (1)](https://github.com/ExtraDmitr/We-ether/assets/160846943/2e58c28d-a9e1-489d-a604-4c56caea4539)
+
