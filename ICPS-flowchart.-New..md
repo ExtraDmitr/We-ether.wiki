@@ -15,6 +15,8 @@ Here’s an overview of the main components and processes we are focused on:
 * **MapBox API** integration for pinning locations on a map either from the IP address or GPS coordinates (GPS not currently functional).
 
 ### Processes
+![SEAS - Implemented flowchart](https://github.com/ExtraDmitr/We-ether/assets/160846943/5937564d-844c-48fb-b109-cf136e1d7628)
+
 * Initialization: Setting up sensors and establishing WiFi connection.
 * Data Acquisition: Reading data from sensors at regular intervals.
 * Data Transmission:
