@@ -7,6 +7,8 @@ To integrate solution into blockchain stack, a following solution _may be_ pursu
 
 ### OrbitDB for Data Storage
 **OrbitDB** uses IPFS for data storage, which offers a distributed method to store and access files. This fits well with systems needing high availability and redundancy without central points of failure.
+
+
 **Role of IPFS.** IPFS provides the underlying technology that OrbitDB uses for storing data across a peer-to-peer network. It allows files to be stored in a distributed manner and retrieves them based on content-addressable hashes. When OrbitDB stores data, it's essentially adding it to IPFS, and the data can be accessed via these unique hashes.
 **Alternatively,** data can be stored on other decentralized data storage services, each with own benefits and limitations. Options are Tableland and Filecoin.
 
