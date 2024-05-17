@@ -30,3 +30,7 @@ Here’s an overview of the main components and processes we are focused on:
 
 ### Decision Points
 **Connection Checks**: Verifying if the WiFi connection exists before sending data.
+
+### Dataflow diagram
+
+![SEAS - Frame 9](https://github.com/ExtraDmitr/We-ether/assets/160846943/13a0e87e-edfb-4719-8da5-29f60d56ec6d)
